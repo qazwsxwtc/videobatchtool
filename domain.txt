@@ -13,5 +13,5 @@ m3u8down = https://github.com/nilaoda/N_m3u8DL-RE/releases
 
 [update]
 web = https://github.com/qazwsxwtc/videobatchtool/releases/download/thirdparty/thirdparty.7z
-v1 = 1.0.0
+v1 = 1.0.69
 v1down = https://github.com/qazwsxwtc/videobatchtool/releases/download/1.0.0
